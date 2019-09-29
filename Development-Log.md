@@ -1,0 +1,2 @@
+### September 29th, 3:00 PM
+All group members present. Taylor, Nick and Landon continued development on Java database functions. Buster cleaned up previous commits and continued working on pushing terminal strings into the token list.
